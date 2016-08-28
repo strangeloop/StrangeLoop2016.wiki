@@ -18,3 +18,16 @@ Copy this to the end and add your details:
 ## Unsession proposals
 
 Voice your interest by adding yourself to the Interest list for different unsessions below.
+
+
+# Let's Get Physical! 
+> A context switch from solving problems in the abstract world of programming to the physical world of rock climbing.
+
+Hosted by: Pamela Ocampo (@pamo)
+Description: Do programmers make good rock climbers? How can we apply the techniques we think about in our code to the act of conquering a bouldering problem? Traditional strength is not a big advantage in climbing until it's used effectively. Performance is about using your energy wisely and visualizing what moves will help overcome the steps to reach the top. Validation comes in the form of testing the hypothetical moves for a pass or fail. Let's embrace the collaborative spirit in open source and apply it to rock climbing for a session of sharing [beta](https://en.wikipedia.org/wiki/Beta_(climbing)) at a nearby climbing gym.*
+
+*We would need to reach out to one of these two to see if they can accommodate the number of people interested. 
+* [Upper Limits](http://upperlimits.com/downtown/visit/)
+* [Climb So iLL](http://climbsoill.com/location-hours/)
+
+Interest: @
