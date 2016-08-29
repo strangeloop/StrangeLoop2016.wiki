@@ -40,3 +40,11 @@ Voice your interest by adding yourself to the Interest list for different unsess
 * __Hosted by:__ Wil Wade ([@wilwade](https://github.com/wilwade))
 * __Description:__ How well do you understand the primary tool in programming: your brain? Join an introductory exploration of flow state, mental models, and burnout.
 * __Interest__: @
+
+
+<a name="redux"/>
+### Redux! Or: Unidirectional Data Flow for Humans
+
+* __Hosted by:__ JC Montemayor Elosua ([@jmont](https://github.com/jmont))
+* __Description:__ Learn about Redux! We will walk through how this architecture works within an app and then if time permits we'll see real examples from my daily work as a web engineer at The New York Times. You should come to this talk if you have no idea what Unidirectional Data Flow is or would like to learn about Redux from a different perspective. Alternative titles for this talk via my coworkers: "Redux: Wut." and "Redux: Y?"
+* __Interest__: @
