@@ -48,3 +48,15 @@ Voice your interest by adding yourself to the Interest list for different unsess
 * __Hosted by:__ JC Montemayor Elosua ([@jmont](https://github.com/jmont))
 * __Description:__ Learn about Redux! We will walk through how this architecture works within an app and then if time permits we'll see real examples from my daily work as a web engineer at The New York Times. You should come to this talk if you have no idea what Unidirectional Data Flow is or would like to learn about Redux from a different perspective. Alternative titles for this talk via my coworkers: "Redux: Wut." and "Redux: Y?"
 * __Interest__: @
+
+
+<a name="converge"/>
+### Converge: Apply Graphs to your Servers
+
+* __Hosted by:__ Steven Borrelli[@stevendborrelli](https://github.com/stevendborrelli)
+* __Description:__ Graphs are the core of tools like git and Apache Spark. In this talk we'll discuss applying
+graphs to a next-generation configuration management tool called Converge. At the heart of Converge is a lazily-evaluated directed graph engine with a type system and built-in health checks. 
+
+You should come to this talk if you are interested in modern infrastructure (like Containers and Schedulers) or want to learn about how we built a graph execution engine. This will be the first public unveiling of Converge. 
+
+* __Interest__: @<id>
