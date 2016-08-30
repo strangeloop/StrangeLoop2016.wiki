@@ -83,7 +83,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Interest__: @<id>
 
 <a name="Weird GitHub"/>
-### Alternate titles: GitHub in the Wild, GitHub you're doing what?
+### Weird GitHub Alternate titles: GitHub in the Wild, GitHub you're doing what?
 
 * __Hosted by:__ Laura Webb [@LRW3bb](https://github.com/LRWebb)
 * __Description:__ GitHub started as a way to work on code, but that's not the only use for it. As the platform continues to grow, the powerful tools of version control, forking, pull requests, changelogs, and platform communication are being used in an ever-increasing variety of projects. This workshop will begin with showcasing examples of interesting use-cases and have a section at the end for 3-minute presentations by those that are using GitHub in unusual ways. Keywords and terms: Museum data, thesis-writing, humor, bots, HR uses of GitHub, data visualization, remixing music, collaborative writing, recipes 
