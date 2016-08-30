@@ -60,3 +60,16 @@ graphs in a next-generation configuration management tool called Converge. At th
 You should come to this talk if you are interested in modern infrastructure (like Containers and Schedulers) or want to learn about how we built a graph execution engine. This will be the first public unveiling of Converge. 
 
 * __Interest__: @<id> @BrianHicks
+
+<a name="culture_hacking"/>
+### Engineering Culture Hacking from Inside Out
+#### Or, How I Learned to Stop Worrying and Start a Committee
+
+* __Hosted by:__ Sam Stokes ([@samstokes](http://blog.samstokes.co.uk))
+* __Description:__ Wish you could use Elm at work?  Are you still selling your manager on functional programming?  Did you finally get your teammates writing unit tests, only to see them forgotten as the next deadline approached?  Do you feel like you're surrounded by a culture that just doesn't care about the same things you do?  And how can you change any of that, without giving up coding and switching to management?
+
+  I'll talk about my experience of culture change in teams of 10, 100 and 1000 engineers, and how I accidentally started a committee and it wasn't terrible.  After my (short) talk we'll have an open discussion about strategies to channel the frustration and actually make a lasting change to the culture of your workplace.
+
+  You should come to this session if you are interested in the human factors involved in introducing new languages, tools and practices, particularly in large organisations prone to inertia.  Bring horror stories and success stories alike!
+
+* __Interest__: @
