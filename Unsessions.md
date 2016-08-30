@@ -81,3 +81,11 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Description:__ Most maker frameworks stop once they get a blinking light. What if we take it further? How can we simplify the APIs using declarative approaches and encourage more makers to try out new ideas? What if we remove all the imperative code where we frequently find bugs? Can we encourage more students to go into the field of software engineering by making it less error prone and intimidating? We will review Pronghorn Embedded Toolkit a new Open Source Java 8 framework for cross platform development on both the RaspberryPi and Intel Edison. We will be sharing our progress (Demos) to date and looking for new ideas.
 
 * __Interest__: @<id>
+
+<a name="Weird GitHub"/>
+### Alternate titles: GitHub in the Wild, GitHub you're doing what?
+
+* __Hosted by:__ Laura Webb [@LRW3bb](https://github.com/LRWebb)
+* __Description:__ GitHub started as a way to work on code, but that's not the only use for it. As the platform continues to grow, the powerful tools of version control, forking, pull requests, changelogs, and platform communication are being used in an ever-increasing variety of projects. This workshop will begin with showcasing examples of interesting use-cases and have a section at the end for 3-minute presentations by those that are using GitHub in unusual ways. Keywords and terms: Museum data, thesis-writing, humor, bots, HR uses of GitHub, data visualization, remixing music, collaborative writing, recipes 
+
+* __Interest__: @<id>
