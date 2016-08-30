@@ -97,3 +97,10 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Description:__ By popular demand (we did this last year and the room filled up), come ask NoRedInk employees about our experiences using [Elm in production](https://www.youtube.com/watch?v=R2FtMbb-nLs) for over a year! We'll have several team members in town for [elm-conf](http://www.elm-conf.us/) as well as Strange Loop, so we should have lots of perspectives available to answer whatever questions you may have. We're also super friendly, so please come say hi!
 
 * __Interest__: @rtfeldman @BrianHicks @scottcorgan @ckoster22 @lukewestby @antigrl
+
+<a name="gamedev"/>
+### Game Developers Show and Tell
+
+* __Hosted by:__ [Mark Mandel](https://twitter.com/neurotic)
+* __Description:__ Games are fun! Game development is fun! Strangeloop people are super smart and interesting! Let's have an unsession to show any and all games that you are working/worked on, get feedback, chat about game development and combine all the things. If you aren't working on a game, but just want to come and see what is going on, ask questions and provide feedback, that sounds great as well. Maybe we'll see some great intersections of FP and Game development - who knows? :smile: 
+* __Interest__: @<id>
