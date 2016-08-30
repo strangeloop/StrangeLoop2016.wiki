@@ -53,7 +53,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 <a name="converge"/>
 ### Converge: Apply Graphs to your Servers
 
-* __Hosted by:__ Steven Borrelli[@stevendborrelli](https://github.com/stevendborrelli)
+* __Hosted by:__ Steven Borrelli [@stevendborrelli](https://github.com/stevendborrelli)
 * __Description:__ Graphs are the core of tools like git and Apache Spark. In this talk we'll discuss applying
 graphs to a next-generation configuration management tool called Converge. At the heart of Converge is a lazily-evaluated directed graph engine with a type system and built-in health checks. 
 
