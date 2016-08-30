@@ -39,7 +39,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ Wil Wade ([@wilwade](https://github.com/wilwade))
 * __Description:__ How well do you understand the primary tool in programming: your brain? Join an introductory exploration of flow state, mental models, and burnout.
-* __Interest__: @
+* __Interest__: @sehqlr
 
 
 <a name="redux"/>
