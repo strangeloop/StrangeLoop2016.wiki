@@ -103,4 +103,4 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
 * __Hosted by:__ [Mark Mandel](https://twitter.com/neurotic)
 * __Description:__ Games are fun! Game development is fun! Strangeloop people are super smart and interesting! Let's have an unsession to show any and all games that you are working/worked on, get feedback, chat about game development and combine all the things. If you aren't working on a game, but just want to come and see what is going on, ask questions and provide feedback, that sounds great as well. Maybe we'll see some great intersections of FP and Game development - who knows? :smile: 
-* __Interest__: @<id>
+* __Interest__: @cemerick
