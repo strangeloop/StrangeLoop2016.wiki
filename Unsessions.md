@@ -39,7 +39,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ Wil Wade ([@wilwade](https://github.com/wilwade))
 * __Description:__ How well do you understand the primary tool in programming: your brain? Join an introductory exploration of flow state, mental models, and burnout.
-* __Interest__: @sehqlr
+* __Interest__: @sehqlr, @mariusbutuc
 
 
 <a name="redux"/>
@@ -88,7 +88,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Hosted by:__ Laura Webb [@LRW3bb](https://twitter.com/LRW3bb)
 * __Description:__ GitHub started as a way to work on code, but that's not the only use for it. As the platform continues to grow, the powerful tools of version control, forking, pull requests, changelogs, and platform communication are being used in an ever-increasing variety of projects. This Unsession will begin with showcasing examples of interesting use-cases and have a section at the end for 3-minute lightning-talks by those that are using GitHub in unusual ways. Keywords and terms: Museum data, thesis-writing, humor, bots, HR uses of GitHub, data visualization, remixing music, collaborative writing, recipes 
 
-* __Interest__: @<id>
+* __Interest__: @mariusbutuc
 
 <a name="elm-in-production"/>
 ### Elm in Production: Panel Q&A
@@ -96,7 +96,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Hosted by:__ Richard Feldman [@rtfeldman](https://twitter.com/rtfeldman) and friends
 * __Description:__ By popular demand (we did this last year and the room filled up), come ask NoRedInk employees about our experiences using [Elm in production](https://www.youtube.com/watch?v=R2FtMbb-nLs) for over a year! We'll have several team members in town for [elm-conf](http://www.elm-conf.us/) as well as Strange Loop, so we should have lots of perspectives available to answer whatever questions you may have. We're also super friendly, so please come say hi!
 
-* __Interest__: @rtfeldman @BrianHicks @scottcorgan @ckoster22 @lukewestby @antigrl @rohanorton
+* __Interest__: @rtfeldman @BrianHicks @scottcorgan @ckoster22 @lukewestby @antigrl @rohanorton, @mariusbutuc
 
 <a name="gamedev"/>
 ### Game Developers Show and Tell
