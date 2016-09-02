@@ -31,7 +31,8 @@ Voice your interest by adding yourself to the Interest list for different unsess
 * [Upper Limits](http://upperlimits.com/downtown/visit/)
 * [Climb So iLL](http://climbsoill.com/location-hours/)
 
-* __Interest:__ @mariusbutuc
+* __Interest:__ @mariusbutuc, @ajitkoti
+
 
 
 <a name="your_brain"/>
@@ -39,7 +40,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ Wil Wade ([@wilwade](https://github.com/wilwade))
 * __Description:__ How well do you understand the primary tool in programming: your brain? Join an introductory exploration of flow state, mental models, and burnout.
-* __Interest__: @sehqlr, @mariusbutuc
+* __Interest__: @sehqlr, @mariusbutuc, @ajitkoti
 
 
 <a name="redux"/>
