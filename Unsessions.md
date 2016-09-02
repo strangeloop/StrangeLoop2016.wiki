@@ -31,7 +31,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 * [Upper Limits](http://upperlimits.com/downtown/visit/)
 * [Climb So iLL](http://climbsoill.com/location-hours/)
 
-* __Interest:__ @mariusbutuc, @ajitkoti
+* __Interest:__ @mariusbutuc
 
 
 
@@ -60,7 +60,7 @@ graphs in a next-generation configuration management tool called Converge. At th
 
 You should come to this talk if you are interested in modern infrastructure (like Containers and Schedulers) or want to learn about how we built a graph execution engine. This will be the first public unveiling of Converge. 
 
-* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani
+* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani @ajitkoti
 
 <a name="culture_hacking"/>
 ### Engineering Culture Hacking from Inside Out
