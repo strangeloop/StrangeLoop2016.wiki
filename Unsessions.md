@@ -121,3 +121,17 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 * __Description:__ Perl 6 is a new language in the Perl and greater dynamic language family, but adopts tons from everyone. From Haskell/Elixir style typed multi-dispatch to Ruby style objects-all-the-way-down, you can pick a model that best fits your problem domain. Add to this some very practical innovations, such as a grammar engine and native stream/promise async/concurrency, and you have both a useful tool and an interesting experimentation platform. The production-ready Rakudo implementation of Perl 6 targets both its own MoarVM and the JVM, and a JS target is in progress! In this session we'll play with Rakudo Perl 6 and do some hacking on it -- a few regular contributors will at least attend and work on some projects (especially the REPL).
 * __Interest__: @hoelzro
 
+<a name="cypress"/>
+### End to End Testing with Cypress
+
+* __Hosted by:__ Brian Mann ([@brian-mann](https://github.com/brian-mann))
+* __Description:__ When we talk about writing end to end tests for the front-end, most developers immediately run into several challenges:
+
+- Testing environments take too long to set up.
+- Tests end up extremely brittle and randomly fail.
+- Error messages are indirect and increase the time it takes to debug.
+- There isn't an easy test-driven development (TDD) process available.
+- Testing through a console fails to give full visibility on why a test failed.
+
+I'll be giving a demo and talking about a new testing tool, [Cypress.io](https://www.cypress.io/). which solves the hardest challenges of testing modern, complex web applications.
+* __Interest__: 
