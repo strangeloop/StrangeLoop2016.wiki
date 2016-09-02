@@ -112,3 +112,11 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 * __Hosted by:__ Jim Pivarski
 * __Description:__ I'm designing a system for analyzing high energy physics data and would like to use a well-known declarative language as a user interface. I considered SQL, but it is far too cumbersome to handle typical queries on nested data structures. I feel like I'm forced to invent a new language to express the kinds of queries I have in mind, but I'd like to ask a room full of StrangeLoop attendees if there might be a better option I'm not aware of. I can present five-minute slides of the kinds of calculations that are common in high energy physics. Note also my [StackOverflow question](http://stackoverflow.com/questions/38831961/what-declarative-language-is-good-at-analysis-of-tree-like-data) on the same topic.
 * __Interest__: @<id>
+
+<a name="perl6"/>
+### Perl 6 / Rakudo Hacking
+
+* __Hosted by:__ [Brock Wilcox](https://twitter.com/awwaiid)
+* __Description:__ Perl 6 is a new language in the Perl and greater dynamic language family, but adopts tons from everyone. From Haskell/Elixir style typed multi-dispatch to Ruby style objects-all-the-way-down, you can pick a model that best fits your problem domain. Add to this some very practical innovations, such as a grammar engine and native stream/promise async/concurrency, and you have both a useful tool and an interesting experimentation platform. The production-ready Rakudo implementation of Perl 6 targets both its own MoarVM and the JVM, and a JS target is in progress! In this session we'll play with Rakudo Perl 6 and do some hacking on it -- a few regular contributors will at least attend and work on some projects (especially the REPL).
+* __Interest__: @<id>
+
