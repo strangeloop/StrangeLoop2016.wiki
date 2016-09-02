@@ -134,4 +134,4 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
   - Testing through a console fails to give full visibility on why a test failed.
 
   I'll be giving a demo and talking about a new testing tool, [Cypress.io](https://www.cypress.io/). which solves the hardest challenges of testing modern, complex web applications.
-* __Interest__: 
+* __Interest__: @kevinold
