@@ -127,11 +127,11 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 * __Hosted by:__ Brian Mann ([@brian-mann](https://github.com/brian-mann))
 * __Description:__ When we talk about writing end to end tests for the front-end, most developers immediately run into several challenges:
 
-- Testing environments take too long to set up.
-- Tests end up extremely brittle and randomly fail.
-- Error messages are indirect and increase the time it takes to debug.
-- There isn't an easy test-driven development (TDD) process available.
-- Testing through a console fails to give full visibility on why a test failed.
+  - Testing environments take too long to set up.
+  - Tests end up extremely brittle and randomly fail.
+  - Error messages are indirect and increase the time it takes to debug.
+  - There isn't an easy test-driven development (TDD) process available.
+  - Testing through a console fails to give full visibility on why a test failed.
 
-I'll be giving a demo and talking about a new testing tool, [Cypress.io](https://www.cypress.io/). which solves the hardest challenges of testing modern, complex web applications.
+  I'll be giving a demo and talking about a new testing tool, [Cypress.io](https://www.cypress.io/). which solves the hardest challenges of testing modern, complex web applications.
 * __Interest__: 
