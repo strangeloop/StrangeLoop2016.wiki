@@ -40,7 +40,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ Wil Wade ([@wilwade](https://github.com/wilwade))
 * __Description:__ How well do you understand the primary tool in programming: your brain? Join an introductory exploration of flow state, mental models, and burnout.
-* __Interest__: @sehqlr, @mariusbutuc, @ajitkoti
+* __Interest__: @sehqlr, @mariusbutuc, @ajitkoti, @rthadani
 
 
 <a name="redux"/>
@@ -60,7 +60,7 @@ graphs in a next-generation configuration management tool called Converge. At th
 
 You should come to this talk if you are interested in modern infrastructure (like Containers and Schedulers) or want to learn about how we built a graph execution engine. This will be the first public unveiling of Converge. 
 
-* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr
+* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani
 
 <a name="culture_hacking"/>
 ### Engineering Culture Hacking from Inside Out
@@ -104,7 +104,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
 * __Hosted by:__ [Mark Mandel](https://twitter.com/neurotic)
 * __Description:__ Games are fun! Game development is fun! Strangeloop people are super smart and interesting! Let's have an unsession to show any and all games that you are working/worked on, get feedback, chat about game development and combine all the things. If you aren't working on a game, but just want to come and see what is going on, ask questions and provide feedback, that sounds great as well. Maybe we'll see some great intersections of FP and Game development - who knows? :smile: 
-* __Interest__: @cemerick
+* __Interest__: @cemerick @rthadani
 
 Sorry if I'm misunderstanding the format: when I heard about this, I thought it would consist of five-minute talks to get feedback from the audience. Some of these other proposals sound more extensive. The following is just something I want to learn about from a room full of experts.
 
