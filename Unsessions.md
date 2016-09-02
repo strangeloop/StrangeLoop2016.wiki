@@ -104,3 +104,11 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Hosted by:__ [Mark Mandel](https://twitter.com/neurotic)
 * __Description:__ Games are fun! Game development is fun! Strangeloop people are super smart and interesting! Let's have an unsession to show any and all games that you are working/worked on, get feedback, chat about game development and combine all the things. If you aren't working on a game, but just want to come and see what is going on, ask questions and provide feedback, that sounds great as well. Maybe we'll see some great intersections of FP and Game development - who knows? :smile: 
 * __Interest__: @cemerick
+
+Sorry if I'm misunderstanding the format: when I heard about this, I thought it would consist of five-minute talks to get feedback from the audience. Some of these other proposals sound more extensive. The following is just something I want to learn about from a room full of experts.
+
+### Declarative language on nested structures
+
+* __Hosted by:__ Jim Pivarski
+* __Description:__ I'm designing a system for analyzing high energy physics data and would like to use a well-known declarative language as a user interface. I considered SQL, but it is far too cumbersome to handle typical queries on nested data structures. I feel like I'm forced to invent a new language to express the kinds of queries I have in mind, but I'd like to ask a room full of StrangeLoop attendees if there might be a better option I'm not aware of. I can present five-minute slides of the kinds of calculations that are common in high energy physics. Note also my [StackOverflow question](http://stackoverflow.com/questions/38831961/what-declarative-language-is-good-at-analysis-of-tree-like-data) on the same topic.
+* __Interest__: @<id>
