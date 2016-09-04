@@ -31,7 +31,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 * [Upper Limits](http://upperlimits.com/downtown/visit/)
 * [Climb So iLL](http://climbsoill.com/location-hours/)
 
-* __Interest:__ @mariusbutuc
+* __Interest:__ @mariusbutuc, @lfittl
 
 
 
@@ -40,7 +40,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ Wil Wade ([@wilwade](https://github.com/wilwade))
 * __Description:__ How well do you understand the primary tool in programming: your brain? Join an introductory exploration of flow state, mental models, and burnout.
-* __Interest__: @sehqlr, @mariusbutuc, @ajitkoti, @rthadani, @VoltiSubito, @cdzombak
+* __Interest__: @sehqlr, @mariusbutuc, @ajitkoti, @rthadani, @VoltiSubito, @cdzombak, @lfittl
 
 
 <a name="redux"/>
@@ -48,7 +48,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ JC Montemayor Elosua ([@jmont](https://github.com/jmont))
 * __Description:__ Learn about Redux! We will walk through how this architecture works within an app and then if time permits we'll see real examples from my daily work as a web engineer at The New York Times. You should come to this talk if you have no idea what Unidirectional Data Flow is or would like to learn about Redux from a different perspective. Alternative titles for this talk via my coworkers: "Redux: Wut." and "Redux: Y?"
-* __Interest__: @cdzombak, @delambo
+* __Interest__: @cdzombak, @delambo, @lfittl
 
 
 <a name="converge"/>
@@ -73,7 +73,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
   You should come to this session if you are interested in the human factors involved in introducing new languages, tools and practices, particularly in large organisations prone to inertia.  Bring horror stories and success stories alike!
 
-* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak
+* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl
 
 <a name="pronghorn"/>
 ### Cross platform declarative embedded(IoT) development on ARM & Intel
@@ -104,7 +104,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
 * __Hosted by:__ [Mark Mandel](https://twitter.com/neurotic)
 * __Description:__ Games are fun! Game development is fun! Strangeloop people are super smart and interesting! Let's have an unsession to show any and all games that you are working/worked on, get feedback, chat about game development and combine all the things. If you aren't working on a game, but just want to come and see what is going on, ask questions and provide feedback, that sounds great as well. Maybe we'll see some great intersections of FP and Game development - who knows? :smile: 
-* __Interest__: @cemerick @rthadani
+* __Interest__: @cemerick @rthadani @lfittl
 
 Sorry if I'm misunderstanding the format: when I heard about this, I thought it would consist of five-minute talks to get feedback from the audience. Some of these other proposals sound more extensive. The following is just something I want to learn about from a room full of experts.
 
