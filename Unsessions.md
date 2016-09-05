@@ -48,7 +48,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ JC Montemayor Elosua ([@jmont](https://github.com/jmont))
 * __Description:__ Learn about Redux! We will walk through how this architecture works within an app and then if time permits we'll see real examples from my daily work as a web engineer at The New York Times. You should come to this talk if you have no idea what Unidirectional Data Flow is or would like to learn about Redux from a different perspective. Alternative titles for this talk via my coworkers: "Redux: Wut." and "Redux: Y?"
-* __Interest__: @cdzombak, @delambo, @lfittl
+* __Interest__: @cdzombak, @delambo, @lfittl, @martinkl
 
 
 <a name="converge"/>
@@ -73,7 +73,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
   You should come to this session if you are interested in the human factors involved in introducing new languages, tools and practices, particularly in large organisations prone to inertia.  Bring horror stories and success stories alike!
 
-* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl
+* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl @martinkl
 
 <a name="pronghorn"/>
 ### Cross platform declarative embedded(IoT) development on ARM & Intel
@@ -112,7 +112,7 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 
 * __Hosted by:__ Jim Pivarski
 * __Description:__ I'm designing a system for analyzing high energy physics data and would like to use a well-known declarative language as a user interface. I considered SQL, but it is far too cumbersome to handle typical queries on nested data structures. I feel like I'm forced to invent a new language to express the kinds of queries I have in mind, but I'd like to ask a room full of StrangeLoop attendees if there might be a better option I'm not aware of. I can present five-minute slides of the kinds of calculations that are common in high energy physics. Note also my [StackOverflow question](http://stackoverflow.com/questions/38831961/what-declarative-language-is-good-at-analysis-of-tree-like-data) on the same topic.
-* __Interest__: @<id>
+* __Interest__: @martinkl
 
 <a name="perl6"/>
 ### Perl 6 / Rakudo Hacking
