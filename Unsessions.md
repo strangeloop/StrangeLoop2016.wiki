@@ -48,7 +48,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ JC Montemayor Elosua ([@jmont](https://github.com/jmont))
 * __Description:__ Learn about Redux! We will walk through how this architecture works within an app and then if time permits we'll see real examples from my daily work as a web engineer at The New York Times. You should come to this talk if you have no idea what Unidirectional Data Flow is or would like to learn about Redux from a different perspective. Alternative titles for this talk via my coworkers: "Redux: Wut." and "Redux: Y?"
-* __Interest__: @cdzombak, @delambo, @lfittl, @martinkl
+* __Interest__: @cdzombak, @delambo, @lfittl, @martinkl, @mtiller
 
 
 <a name="converge"/>
@@ -60,7 +60,7 @@ graphs in a next-generation configuration management tool called Converge. At th
 
 You should come to this talk if you are interested in modern infrastructure (like Containers and Schedulers) or want to learn about how we built a graph execution engine. This will be the first public unveiling of Converge. 
 
-* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani @ajitkoti @VoltiSubito
+* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani @ajitkoti @VoltiSubito @mtiller
 
 <a name="culture_hacking"/>
 ### Engineering Culture Hacking from Inside Out
@@ -97,14 +97,14 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Hosted by:__ Richard Feldman [@rtfeldman](https://twitter.com/rtfeldman) and friends
 * __Description:__ By popular demand (we did this last year and the room filled up), come ask NoRedInk employees about our experiences using [Elm in production](https://www.youtube.com/watch?v=R2FtMbb-nLs) for over a year! We'll have several team members in town for [elm-conf](http://www.elm-conf.us/) as well as Strange Loop, so we should have lots of perspectives available to answer whatever questions you may have. We're also super friendly, so please come say hi!
 
-* __Interest__: @rtfeldman @BrianHicks @scottcorgan @ckoster22 @lukewestby @antigrl @rohanorton, @mariusbutuc @stellanor @jasondew
+* __Interest__: @rtfeldman @BrianHicks @scottcorgan @ckoster22 @lukewestby @antigrl @rohanorton, @mariusbutuc @stellanor @jasondew @mtiller
 
 <a name="gamedev"/>
 ### Game Developers Show and Tell
 
 * __Hosted by:__ [Mark Mandel](https://twitter.com/neurotic)
 * __Description:__ Games are fun! Game development is fun! Strangeloop people are super smart and interesting! Let's have an unsession to show any and all games that you are working/worked on, get feedback, chat about game development and combine all the things. If you aren't working on a game, but just want to come and see what is going on, ask questions and provide feedback, that sounds great as well. Maybe we'll see some great intersections of FP and Game development - who knows? :smile: 
-* __Interest__: @cemerick @rthadani @lfittl
+* __Interest__: @cemerick @rthadani @lfittl @mtiller
 
 Sorry if I'm misunderstanding the format: when I heard about this, I thought it would consist of five-minute talks to get feedback from the audience. Some of these other proposals sound more extensive. The following is just something I want to learn about from a room full of experts.
 
