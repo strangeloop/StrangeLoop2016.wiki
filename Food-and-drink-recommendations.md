@@ -114,7 +114,8 @@ Feel/Aesthetic: Hipsters with families, post grad millenials, ALL the ethnic foo
 
 * Lona’s Little Eats 2199 California Ave, St. Louis, MO 63104
 
-### Benton Park/Jefferson: Residential, beautiful homes
+### Benton Park/Jefferson
+Residential, beautiful homes
 
 * Byrd and Barrel 3422 S Jefferson Ave, St. Louis, MO 63118
 
@@ -122,7 +123,8 @@ Feel/Aesthetic: Hipsters with families, post grad millenials, ALL the ethnic foo
 
 * Fritanga (Nicaraguan) 2208 S Jefferson Ave, St. Louis, MO 63104
 
-### Soulard: Beers, Blues, and BBQ…Soulard literally means drunkard in french
+### Soulard
+Beers, Blues, and BBQ…Soulard literally means drunkard in french
 
 * International Tap House-ITAP an international tap house with a taco and pizza joint attached WHAT?
 
