@@ -81,7 +81,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Hosted by:__ Nathan Tippy [@nathantippy](https://github.com/oci-pronghorn/PronghornIoT-Archetype)
 * __Description:__ Most maker frameworks stop once they get a blinking light. What if we take it further? How can we simplify the APIs using declarative approaches and encourage more makers to try out new ideas? What if we remove all the imperative code where we frequently find bugs? Can we encourage more students to go into the field of software engineering by making it less error prone and intimidating? We will review Pronghorn Embedded Toolkit a new Open Source Java 8 framework for cross platform development on both the RaspberryPi and Intel Edison. We will be sharing our progress (Demos) to date and looking for new ideas.
 
-* __Interest__: @VoltiSubito @gabejohnson
+* __Interest__: @VoltiSubito [@gabejohnson](https://twitter.com/gabeijohnson)
 
 <a name="Weird GitHub"/>
 ### Weird GitHub: Alternate titles: GitHub in the Wild, GitHub you're doing what?
