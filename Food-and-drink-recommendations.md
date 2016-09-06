@@ -124,9 +124,7 @@ Feel/Aesthetic: Hipsters with families, post grad millenials, ALL the ethnic foo
 
 ### Soulard: Beers, Blues, and BBQ…Soulard literally means drunkard in french
 
-* International Tap House-ITAP an international tap house with a taco and pizza joint attached
-
-WHAT?
+* International Tap House-ITAP an international tap house with a taco and pizza joint attached WHAT?
 
 * Epic 1711A S. 9th Street, St Louis, MO 63104
 
@@ -134,9 +132,8 @@ WHAT?
 
 * Bogart’s 1627 S 9th St, St. Louis, MO 63104
 
-### Cherokee: Not fake hipster, real hipster…I’m talkin&#39; Barista-Tattoo- Artist-Musician- True-to- the-
-
-game-Hipster oh and…antiques
+### Cherokee
+Not fake hipster, real hipster…I’m talkin&#39; Barista-Tattoo- Artist-Musician- True-to- the-game-Hipster oh and…antiques
 
 * Tons of Mexican food and awesome shops
 
