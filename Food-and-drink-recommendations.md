@@ -15,15 +15,19 @@ Feel free to add your own suggestions!
 
 * [Rooster](http://roosterstl.com/) - 1104 Locust St. - holy crepes!
 
+## Coffee
+
+## Sweets
+
+## Vegan
+
 ## Beer / drinks
 
 * [Schlafly Tap Room](http://schlafly.com/tap-room/) - 2100 Locust St. - oldest local small brewer
 * [Square One Brewery & Distillery](http://squareonebrewery.com) - 1727 Park Ave - good brew-pub type food, great beer/spirits
 * [Planter's House](http://plantershousestl.com) - 1000 Mississippi - cocktails
 
-## Coffee
 
-## Sweets
 
 
 
