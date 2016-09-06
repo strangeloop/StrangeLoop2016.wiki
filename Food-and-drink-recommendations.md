@@ -2,7 +2,8 @@ Feel free to add your own suggestions!
 
 ## BBQ
 
-* [Pappy's](http://www.pappyssmokehouse.com/) - 3106 Olive St
+* [Pappy's Smokehouse](http://www.pappyssmokehouse.com/) - 3106 Olive St
+* [Bogart's Smokehouse](http://bogartssmokehouse.com) - 1627 S 9th St
 
 ## Lunch/dinner
 
