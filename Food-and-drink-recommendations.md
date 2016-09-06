@@ -6,8 +6,14 @@ Feel free to add your own suggestions!
 
 ## Lunch/dinner
 
+* [Eleven Eleven Mississippi](1111-m.com) - 1111 Mississippi
+* [Square One Brewery & Distillery](http://squareonebrewery.com) - 1727 Park Ave - good brew-pub type food, great beer/spirits
+
 ## Breakfast
+
+* [Rooster](http://roosterstl.com/) - 1104 Locust St. - holy crepes!
 
 ## Beer / drinks
 
-
+* [Schlafly Tap Room](http://schlafly.com/tap-room/) - 2100 Locust St. - oldest local small brewer
+* [Square One Brewery & Distillery](http://squareonebrewery.com) - 1727 Park Ave - good brew-pub type food, great beer/spirits
