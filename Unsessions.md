@@ -31,7 +31,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 * [Upper Limits](http://upperlimits.com/downtown/visit/)
 * [Climb So iLL](http://climbsoill.com/location-hours/)
 
-* __Interest:__ @mariusbutuc, @lfittl
+* __Interest:__ @mariusbutuc, @lfittl, @gbramwell
 
 
 
