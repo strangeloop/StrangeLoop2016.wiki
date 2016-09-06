@@ -6,6 +6,7 @@ Feel free to add your own suggestions!
 
 ## Lunch/dinner
 
+* [Bailey's Range](http://baileysrange.com) - 920 Olive St - upscale burgers, boozy milkshakes
 * [Eleven Eleven Mississippi](1111-m.com) - 1111 Mississippi
 * [Square One Brewery & Distillery](http://squareonebrewery.com) - 1727 Park Ave - good brew-pub type food, great beer/spirits
 
