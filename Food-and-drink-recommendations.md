@@ -30,6 +30,11 @@ Feel free to add your own suggestions!
 
 ## Vegan
 
+These places have some reasonable vegan options:
+* [Pi Pizzeria](http://pi-pizza.com/faqs) 610 Washington Ave
+* [Rooster](http://roosterstl.com/) - 1104 Locust St.
+* [Smoothie King](http://www.smoothieking.com/location/view?store=1098) 1211 Pine Street
+
 ## Beer / drinks
 
 * [Schlafly Tap Room](http://schlafly.com/tap-room/) - 2100 Locust St. - oldest local small brewer
@@ -60,7 +65,7 @@ Feel free to add your own suggestions!
 
 * Schlafly Tap Room 2100 Locust St, St. Louis, MO 63103
 
-* Pi Pizerria Washington Ave, St. Louis, MO 63101
+* Pi Pizzeria Washington Ave, St. Louis, MO 63101
 
 * Lucas Park Grille 1234 Washington Ave St. Louis, MO 63103
 
