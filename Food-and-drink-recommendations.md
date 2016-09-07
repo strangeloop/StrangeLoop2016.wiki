@@ -32,9 +32,11 @@ Feel free to add your own suggestions!
 
 ## Vegan
 
-These places have some reasonable vegan options:
+These places are close and look like they have some reasonable vegan options:
+* [Bailey's Range](http://baileysrange.com) 920 Olive St
 * [Pi Pizzeria](http://pi-pizza.com/faqs) 610 Washington Ave
-* [Rooster](http://roosterstl.com/) - 1104 Locust St.
+* [Rooster](http://roosterstl.com/) 1104 Locust St.
+* [Small Batch](http://smallbatchstl.com/) 3001 Locust St.
 * [Smoothie King](http://www.smoothieking.com/location/view?store=1098) 1211 Pine Street
 
 ## Beer / drinks
