@@ -5,6 +5,7 @@ Feel free to add your own suggestions!
 * [Pappy's Smokehouse](http://www.pappyssmokehouse.com/) - 3106 Olive St
 * [Bogart's Smokehouse](http://bogartssmokehouse.com) - 1627 S 9th St
 * [Salt+Smoke](http://saltandsmokestl.com/) - Delmar Loop
+* [Sugarfire](http://www.sugarfiresmokehouse.com/) - [605 Washington Ave, St. Louis](https://www.google.com/maps/place/605+Washington+Ave,+St.+Louis,+MO+63101/@38.6305868,-90.1915737,17z/data=!3m1!4b1!4m5!3m4!1s0x87d8b31f7256c757:0x3827bdf18d0cfb85!8m2!3d38.6305868!4d-90.189385)
 
 ## Lunch/dinner
 
