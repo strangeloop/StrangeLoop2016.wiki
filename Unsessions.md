@@ -60,7 +60,7 @@ graphs in a next-generation configuration management tool called Converge. At th
 
 You should come to this talk if you are interested in modern infrastructure (like Containers and Schedulers) or want to learn about how we built a graph execution engine. This will be the first public unveiling of Converge. 
 
-* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani @ajitkoti @VoltiSubito @mtiller @capicue @tolmasky
+* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani @ajitkoti @VoltiSubito @mtiller @capicue @tolmasky @quoll
 
 <a name="culture_hacking"/>
 ### Engineering Culture Hacking from Inside Out
@@ -112,7 +112,7 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 
 * __Hosted by:__ Jim Pivarski
 * __Description:__ I'm designing a system for analyzing high energy physics data and would like to use a well-known declarative language as a user interface. I considered SQL, but it is far too cumbersome to handle typical queries on nested data structures. I feel like I'm forced to invent a new language to express the kinds of queries I have in mind, but I'd like to ask a room full of StrangeLoop attendees if there might be a better option I'm not aware of. I can present five-minute slides of the kinds of calculations that are common in high energy physics. Note also my [StackOverflow question](http://stackoverflow.com/questions/38831961/what-declarative-language-is-good-at-analysis-of-tree-like-data) on the same topic.
-* __Interest__: @martinkl @cemerick
+* __Interest__: @martinkl @cemerick @quoll
 
 <a name="perl6"/>
 ### Perl 6 / Rakudo Hacking
