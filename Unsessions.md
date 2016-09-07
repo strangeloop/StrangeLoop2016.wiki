@@ -112,7 +112,7 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 
 * __Hosted by:__ Jim Pivarski
 * __Description:__ I'm designing a system for analyzing high energy physics data and would like to use a well-known declarative language as a user interface. I considered SQL, but it is far too cumbersome to handle typical queries on nested data structures. I feel like I'm forced to invent a new language to express the kinds of queries I have in mind, but I'd like to ask a room full of StrangeLoop attendees if there might be a better option I'm not aware of. I can present five-minute slides of the kinds of calculations that are common in high energy physics. Note also my [StackOverflow question](http://stackoverflow.com/questions/38831961/what-declarative-language-is-good-at-analysis-of-tree-like-data) on the same topic.
-* __Interest__: @martinkl
+* __Interest__: @martinkl @cemerick
 
 <a name="perl6"/>
 ### Perl 6 / Rakudo Hacking
