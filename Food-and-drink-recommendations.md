@@ -30,6 +30,11 @@ Feel free to add your own suggestions!
 
 ## Sweets
 
+* [RJ Chocolatier](http://rjchocolatier.com/) - 14882 Clayton Rd 
+Chesterfield, MO
+* [Bissinger's](http://www.bissingers.com/store-locations) - 1600 North Broadway
+* [Park Ave Coffee](http://parkavenuecoffee.com/) - 417 N. 10th Street Gooey Butter Cake
+
 ## Vegan
 
 These places are close and look like they have some reasonable vegan options:
