@@ -31,7 +31,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 * [Upper Limits](http://upperlimits.com/downtown/visit/)
 * [Climb So iLL](http://climbsoill.com/location-hours/)
 
-* __Interest:__ @mariusbutuc, @lfittl, @gbramwell, @ivern
+* __Interest:__ @mariusbutuc, @lfittl, @gbramwell, @ivern, @yonet
 
 
 
@@ -40,7 +40,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ Wil Wade ([@wilwade](https://github.com/wilwade))
 * __Description:__ How well do you understand the primary tool in programming: your brain? Join an introductory exploration of flow state, mental models, and burnout.
-* __Interest__: @sehqlr, @mariusbutuc, @ajitkoti, @rthadani, @VoltiSubito, @cdzombak, @lfittl, @jamieinfinity, @stellanor, @j_fultz
+* __Interest__: @sehqlr, @mariusbutuc, @ajitkoti, @rthadani, @VoltiSubito, @cdzombak, @lfittl, @jamieinfinity, @stellanor, @j_fultz, @yonet
 
 
 <a name="redux"/>
@@ -134,4 +134,4 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
   - Testing through a console fails to give full visibility on why a test failed.
 
   I'll be giving a demo and talking about a new testing tool, [Cypress.io](https://www.cypress.io/). which solves the hardest challenges of testing modern, complex web applications.
-* __Interest__: @kevinold, @daneezo, @jennifer-mann
+* __Interest__: @kevinold, @daneezo, @jennifer-mann, @yonet
