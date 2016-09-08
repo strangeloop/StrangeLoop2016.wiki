@@ -145,7 +145,7 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 * __Description:__ There are a lot of opinions about unit testing JavaScript. Should I do test-driven development (TDD) or no? Do I need 100% code coverage? How do I test UI code?
 
 This session will be more of a round table-type discussion than a presentation. I will come prepared with topics to discuss, not necessarily to present. You should come prepared to chat and give your take on unit testing JavaScript (or feel free to just listen as others do so) and we'll all walk away from the experience with things to think about hopefully.
-* __Interest__: @kentcdodds, you?
+* __Interest__: @kentcdodds, @VoltiSubito, you?
 
 <a name="anchor"/>
 ### Docker/Container Patterns and Practices
@@ -155,4 +155,4 @@ This session will be more of a round table-type discussion than a presentation. 
 * __Hosted by:__ Bret Fisher [The GHubs](https://github.com/BretFisher) [The Twitters](https://twitter.com/BretFisher)
 * __Description:__ This unsession is more of birds-of-a-feather style where I'll start the conversation and based on who shows up, it could lead to some Q&A with me or other Docker-in-Production attendees, or us all sharing Docker stories to the group. What you learned 6 months ago is likely no longer current in this fast-paced ecosystem. I'm also teaching the [pre-conf workshop](http://thestrangeloop.com/2016/deploying-and-scaling-applications-with-docker.html), and build/run container systems daily, so hope we all learn something.
 
-* __Interest__: @BretFisher, @markmandel and?
+* __Interest__: @BretFisher, @markmandel, @VoltiSubito and?
