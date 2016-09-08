@@ -9,6 +9,16 @@ This wiki page is for board game sign ups.  Please post a game and then add how 
 * Spot 3
 * Spot 4
 
+#### (Betrayal at House on the Hill)[https://boardgamegeek.com/boardgame/10547/betrayal-house-hill] ####
+(Host: (Braden O'Guinn)[twitter.com/broguinn]) Betrayal at House on the Hill is a game of murderous intrigue where 3-6 1950's B movie characters explore a twisted haunted mansion collaboratively -- **until!!** -- one of them is discovered to be the eponymous betrayer. Famous for its camp and creativity more than a well-balanced game engine, the out-of-print _Betrayal_ is a 1-to-2 hour game full of cannibals, vampires, and spooky story telling.
+
+* Braden O'Guinn
+* Spot 2
+* Spot 3
+* Spot 4
+* Spot 5
+* Spot 6
+
 #### Your Game Here ####
 (Host: Game Owner) Blurb blurb. This is a moderately difficult game for beginners... these games usually last for X hours|minutes|days, but it's a lot of fun...
 
