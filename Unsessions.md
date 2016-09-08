@@ -89,7 +89,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Hosted by:__ Laura Webb [@LRW3bb](https://twitter.com/LRW3bb)
 * __Description:__ GitHub started as a way to work on code, but that's not the only use for it. As the platform continues to grow, the powerful tools of version control, forking, pull requests, changelogs, and platform communication are being used in an ever-increasing variety of projects. This Unsession will begin with showcasing examples of interesting use-cases and have a section at the end for 3-minute lightning-talks by those that are using GitHub in unusual ways. Keywords and terms: Museum data, thesis-writing, humor, bots, HR uses of GitHub, data visualization, remixing music, collaborative writing, recipes 
 
-* __Interest__: @mariusbutuc, @cdzombak, @jamieinfinity, @j_fultz, @smourapina
+* __Interest__: @mariusbutuc, @cdzombak, @jamieinfinity, @j_fultz, @smourapina, @mel_tar
 
 <a name="elm-in-production"/>
 ### Elm in Production: Panel Q&A
@@ -97,14 +97,14 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Hosted by:__ Richard Feldman [@rtfeldman](https://twitter.com/rtfeldman) and friends
 * __Description:__ By popular demand (we did this last year and the room filled up), come ask NoRedInk employees about our experiences using [Elm in production](https://www.youtube.com/watch?v=R2FtMbb-nLs) for over a year! We'll have several team members in town for [elm-conf](http://www.elm-conf.us/) as well as Strange Loop, so we should have lots of perspectives available to answer whatever questions you may have. We're also super friendly, so please come say hi!
 
-* __Interest__: @rtfeldman @BrianHicks @scottcorgan @ckoster22 @lukewestby @antigrl @rohanorton, @mariusbutuc @stellanor @jasondew @mtiller @capicue, @ivern, @knewter, @adomokos
+* __Interest__: @rtfeldman @BrianHicks @scottcorgan @ckoster22 @lukewestby @antigrl @rohanorton, @mariusbutuc @stellanor @jasondew @mtiller @capicue, @ivern, @knewter, @adomoko
 
 <a name="gamedev"/>
 ### Game Developers Show and Tell
 
 * __Hosted by:__ [Mark Mandel](https://twitter.com/neurotic)
 * __Description:__ Games are fun! Game development is fun! Strangeloop people are super smart and interesting! Let's have an unsession to show any and all games that you are working/worked on, get feedback, chat about game development and combine all the things. If you aren't working on a game, but just want to come and see what is going on, ask questions and provide feedback, that sounds great as well. Maybe we'll see some great intersections of FP and Game development - who knows? :smile: 
-* __Interest__: @cemerick @rthadani @lfittl @mtiller @conniez @dead_lugosi
+* __Interest__: @cemerick @rthadani @lfittl @mtiller @conniez @dead_lugosi @mel_tar
 
 Sorry if I'm misunderstanding the format: when I heard about this, I thought it would consist of five-minute talks to get feedback from the audience. Some of these other proposals sound more extensive. The following is just something I want to learn about from a room full of experts.
 
@@ -134,4 +134,4 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
   - Testing through a console fails to give full visibility on why a test failed.
 
   I'll be giving a demo and talking about a new testing tool, [Cypress.io](https://www.cypress.io/). which solves the hardest challenges of testing modern, complex web applications.
-* __Interest__: @kevinold, @daneezo, @jennifer-mann, @yonet, @antigrl
+* __Interest__: @kevinold, @daneezo, @jennifer-mann, @yonet, @antigrl, @mel_tar
