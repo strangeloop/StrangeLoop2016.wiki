@@ -135,3 +135,14 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 
   I'll be giving a demo and talking about a new testing tool, [Cypress.io](https://www.cypress.io/). which solves the hardest challenges of testing modern, complex web applications.
 * __Interest__: @kevinold, @daneezo, @jennifer-mann, @yonet, @antigrl, @mel_tar
+
+<a name="testing-js"/>
+### Unit Testing JavaScript
+
+> UI, Node, and everything in between.
+
+* __Hosted by:__ Kent C. Dodds [@kentcdodds](https://twitter.com/kentcdodds)
+* __Description:__ There are a lot of opinions about unit testing JavaScript. Should I do test-driven development (TDD) or no? Do I need 100% code coverage? How do I test UI code?
+
+This session will be more of a round table-type discussion than a presentation. I will come prepared with topics to discuss, not necessarily to present. You should come prepared to chat and give your take on unit testing JavaScript (or feel free to just listen as others do so) and we'll all walk away from the experience with things to think about hopefully.
+* __Interest__: @kentcdodds, you?
