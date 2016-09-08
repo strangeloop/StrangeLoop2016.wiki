@@ -156,3 +156,15 @@ This session will be more of a round table-type discussion than a presentation. 
 * __Description:__ This unsession is more of birds-of-a-feather style where I'll start the conversation and based on who shows up, it could lead to some Q&A with me or other Docker-in-Production attendees, or us all sharing Docker stories to the group. What you learned 6 months ago is likely no longer current in this fast-paced ecosystem. I'm also teaching the [pre-conf workshop](http://thestrangeloop.com/2016/deploying-and-scaling-applications-with-docker.html), and build/run container systems daily, so hope we all learn something.
 
 * __Interest__: @BretFisher, @markmandel, @VoltiSubito, @phunsberger, @swaroopch and?
+
+<a name="ml"/>
+### Getting started with Machine Learning
+
+* __Hosted by:__ ??
+* __Description:__ There is a lot going on in the world of ML and AI, and this is a request for a session by knowledgeable folks to guide new folks like me on how to learn more about it, for example:
+** What is the difference between Machine Learning, Artificial Intelligence, and Deep Learning?
+** What are the prerequisites?
+** Simplest way to get started? Keras? TensorFlow? A cloud platform?
+** Simplest way to get data?
+** What's the best way to learn? "Follow" Kaggle? Meetups? Online communities?
+* __Interest__: @swaroopch
