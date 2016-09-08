@@ -162,9 +162,11 @@ This session will be more of a round table-type discussion than a presentation. 
 
 * __Hosted by:__ ??
 * __Description:__ There is a lot going on in the world of ML and AI, and this is a request for a session by knowledgeable folks to guide new folks like me on how to learn more about it, for example:
-** What is the difference between Machine Learning, Artificial Intelligence, and Deep Learning?
-** What are the prerequisites?
-** Simplest way to get started? Keras? TensorFlow? A cloud platform?
-** Simplest way to get data?
-** What's the best way to learn? "Follow" Kaggle? Meetups? Online communities?
+
+    * What is the difference between Machine Learning, Artificial Intelligence, and Deep Learning?
+    * What are the prerequisites?
+    * Simplest way to get started? Keras? TensorFlow? A cloud platform?
+    * Simplest way to get data?
+    * What's the best way to learn? "Follow" Kaggle? Meetups? Online communities?
+
 * __Interest__: @swaroopch
