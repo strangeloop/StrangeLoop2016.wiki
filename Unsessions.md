@@ -122,7 +122,7 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 * __Interest__: @hoelzro @mattnashbrowns
 
 <a name="cypress"/>
-### End to End Testing with Cypress
+### Unit, Integration, and E2E Testing with Cypress
 
 * __Hosted by:__ Brian Mann ([@brian-mann](https://github.com/brian-mann))
 * __Description:__ When we talk about writing end to end tests for the front-end, most developers immediately run into several challenges:
