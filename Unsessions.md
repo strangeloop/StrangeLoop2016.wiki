@@ -48,7 +48,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ JC Montemayor Elosua ([@jmont](https://github.com/jmont))
 * __Description:__ Learn about Redux! We will walk through how this architecture works within an app and then if time permits we'll see real examples from my daily work as a web engineer at The New York Times. You should come to this talk if you have no idea what Unidirectional Data Flow is or would like to learn about Redux from a different perspective. Alternative titles for this talk via my coworkers: "Redux: Wut." and "Redux: Y?"
-* __Interest__: @aufrank, @cdzombak, @delambo, @lfittl, @martinkl, @mtiller, @carolinemarcks
+* __Interest__: @aufrank, @cdzombak, @delambo, @lfittl, @martinkl, @mtiller, @carolinemarcks, @antigrl
 
 
 <a name="converge"/>
@@ -73,7 +73,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
   You should come to this session if you are interested in the human factors involved in introducing new languages, tools and practices, particularly in large organisations prone to inertia.  Bring horror stories and success stories alike!
 
-* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl @martinkl @jamieinfinity @stellanor @jasondew @tinyels @j_fultz, @ivern @lgdean @carolinemarcks
+* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl @martinkl @jamieinfinity @stellanor @jasondew @tinyels @j_fultz, @ivern @lgdean @carolinemarcks @antigrl
 
 <a name="pronghorn"/>
 ### Cross platform declarative embedded(IoT) development on ARM & Intel
@@ -134,4 +134,4 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
   - Testing through a console fails to give full visibility on why a test failed.
 
   I'll be giving a demo and talking about a new testing tool, [Cypress.io](https://www.cypress.io/). which solves the hardest challenges of testing modern, complex web applications.
-* __Interest__: @kevinold, @daneezo, @jennifer-mann, @yonet
+* __Interest__: @kevinold, @daneezo, @jennifer-mann, @yonet, @antigrl
