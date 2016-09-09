@@ -160,13 +160,14 @@ This session will be more of a round table-type discussion than a presentation. 
 <a name="ml"/>
 ### Getting started with Machine Learning
 
-* __Hosted by:__ ??
-* __Description:__ There is a lot going on in the world of ML and AI, and this is a request for a session by knowledgeable folks to guide new folks like me on how to learn more about it, for example:
+* __Hosted by:__ Andrew Donoho, A Machine Learning Beginner, I've deployed classifiers and scoring systems.
+* __Description:__ There is a lot going on in the world of ML and AI. This beginner BoF is to discuss how to educate ourselves about machine learning techniques:
 
     * What is the difference between Machine Learning, Artificial Intelligence, and Deep Learning?
     * What are the prerequisites?
+    * What resources are available?
     * Simplest way to get started? Keras? TensorFlow? A cloud platform?
     * Simplest way to get data?
     * What's the best way to learn? "Follow" Kaggle? Meetups? Online communities?
 
-* __Interest__: @swaroopch
+* __Interest__: @swaroopch, @adonoho
