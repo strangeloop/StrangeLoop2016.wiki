@@ -170,4 +170,4 @@ This session will be more of a round table-type discussion than a presentation. 
     * Simplest way to get data?
     * What's the best way to learn? "Follow" Kaggle? Meetups? Online communities?
 
-* __Interest__: @swaroopch, @adonoho, @jamieinfinity
+* __Interest__: @swaroopch, @adonoho, @jamieinfinity, @sylphiae
