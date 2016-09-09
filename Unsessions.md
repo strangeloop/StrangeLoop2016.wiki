@@ -40,7 +40,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ Wil Wade ([@wilwade](https://github.com/wilwade))
 * __Description:__ How well do you understand the primary tool in programming: your brain? Join an introductory exploration of flow state, mental models, and burnout.
-* __Interest__: @sehqlr, @mariusbutuc, @ajitkoti, @rthadani, @VoltiSubito, @cdzombak, @lfittl, @jamieinfinity, @stellanor, @j_fultz, @yonet, @conniez, @BretFisher @markmandel
+* __Interest__: @sehqlr, @mariusbutuc, @ajitkoti, @rthadani, @VoltiSubito, @cdzombak, @lfittl, @jamieinfinity, @stellanor, @j_fultz, @yonet, @conniez, @BretFisher @markmandel @hillaryj
 
 
 <a name="redux"/>
@@ -73,7 +73,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
   You should come to this session if you are interested in the human factors involved in introducing new languages, tools and practices, particularly in large organisations prone to inertia.  Bring horror stories and success stories alike!
 
-* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl @martinkl @jamieinfinity @stellanor @jasondew @tinyels @j_fultz, @ivern @lgdean @carolinemarcks @antigrl @jcsims @sylphiae
+* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl @martinkl @jamieinfinity @stellanor @jasondew @tinyels @j_fultz, @ivern @lgdean @carolinemarcks @antigrl @jcsims @sylphiae @hillaryj
 
 <a name="pronghorn"/>
 ### Cross platform declarative embedded(IoT) development on ARM & Intel
