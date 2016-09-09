@@ -48,7 +48,7 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Hosted by:__ JC Montemayor Elosua ([@jmont](https://github.com/jmont))
 * __Description:__ Learn about Redux! We will walk through how this architecture works within an app and then if time permits we'll see real examples from my daily work as a web engineer at The New York Times. You should come to this talk if you have no idea what Unidirectional Data Flow is or would like to learn about Redux from a different perspective. Alternative titles for this talk via my coworkers: "Redux: Wut." and "Redux: Y?"
-* __Interest__: @aufrank, @cdzombak, @delambo, @lfittl, @martinkl, @mtiller, @carolinemarcks, @antigrl
+* __Interest__: @aufrank, @cdzombak, @delambo, @lfittl, @martinkl, @mtiller, @carolinemarcks, @antigrl, @tinyels
 
 
 <a name="converge"/>
@@ -145,7 +145,7 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 * __Description:__ There are a lot of opinions about unit testing JavaScript. Should I do test-driven development (TDD) or no? Do I need 100% code coverage? How do I test UI code?
 
 This session will be more of a round table-type discussion than a presentation. I will come prepared with topics to discuss, not necessarily to present. You should come prepared to chat and give your take on unit testing JavaScript (or feel free to just listen as others do so) and we'll all walk away from the experience with things to think about hopefully.
-* __Interest__: @kentcdodds, @VoltiSubito, @jamieinfinity, you?
+* __Interest__: @kentcdodds, @VoltiSubito, @jamieinfinity, @tinyels, you?
 
 <a name="anchor"/>
 ### Docker/Container Patterns and Practices
