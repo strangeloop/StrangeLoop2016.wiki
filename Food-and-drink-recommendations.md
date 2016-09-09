@@ -51,6 +51,7 @@ These places are close and look like they have some reasonable vegan options:
 * [Planter's House](http://plantershousestl.com) - 1000 Mississippi - cocktails
 * [4 Hands Brewing Co](http://4handsbrewery.com) - 1220 S 8th St
 * [Perennial Artisan Ales](http://www.perennialbeer.com/) -  8125 MICHIGAN AVE - Craft brewery with light food options
+* [Alpha Brewing Company](http://www.alphabrewingcompany.com/) - A FEW BLOCKS AWAY: 1409 Washington Ave
 * [Side Project Brewing](http://www.thesideprojectcellar.com/) - Requires a drive out to Maplewood, but known as one of the best breweries in the country. (no food)
 
 ## Within a mile of the Union Station Hotel and Peabody Opera House
