@@ -112,7 +112,7 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 
 * __Hosted by:__ Jim Pivarski
 * __Description:__ I'm designing a system for analyzing high energy physics data and would like to use a well-known declarative language as a user interface. I considered SQL, but it is far too cumbersome to handle typical queries on nested data structures. I feel like I'm forced to invent a new language to express the kinds of queries I have in mind, but I'd like to ask a room full of StrangeLoop attendees if there might be a better option I'm not aware of. I can present five-minute slides of the kinds of calculations that are common in high energy physics. Note also my [StackOverflow question](http://stackoverflow.com/questions/38831961/what-declarative-language-is-good-at-analysis-of-tree-like-data) on the same topic.
-* __Interest__: @martinkl @cemerick @quoll
+* __Interest__: @martinkl @cemerick @quoll @sehqlr
 
 <a name="perl6"/>
 ### Perl 6 / Rakudo Hacking
@@ -170,7 +170,7 @@ This session will be more of a round table-type discussion than a presentation. 
     * Simplest way to get data?
     * What's the best way to learn? "Follow" Kaggle? Meetups? Online communities?
 
-* __Interest__: @swaroopch, @adonoho, @jamieinfinity, @sylphiae
+* __Interest__: @swaroopch, @adonoho, @jamieinfinity, @sylphiae, @sehqlr
 
 <a name="sdit"/>
 ### Supporting Diversity in Tech
@@ -180,4 +180,4 @@ This session will be more of a round table-type discussion than a presentation. 
 
   This unsession is to have a discussion on what groups can do to expand membership, help their members directly, and what can be done in outreach and collaborations with industry to effect positive change. We are interested in new ideas, as well as sharing experience on what has and has not worked in the past. Open to anyone who would like to support greater diversity of people in technology.
 
-* __Interest__: @quoll, 
+* __Interest__: @quoll, @sehqlr
