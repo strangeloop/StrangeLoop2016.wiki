@@ -171,13 +171,3 @@ This session will be more of a round table-type discussion than a presentation. 
     * What's the best way to learn? "Follow" Kaggle? Meetups? Online communities?
 
 * __Interest__: @swaroopch, @adonoho, @jamieinfinity, @sylphiae, @sehqlr
-
-<a name="sdit"/>
-### Supporting Diversity in Tech
-
-* __Hosted by:__ Paula Gearon, [@quoll](https://twitter.com/quoll)
-* __Description:__ There are many groups that provide safe, supportive venues for minority groups in technology, such as [Women Who Code](https://www.womenwhocode.com/), [Blacks in Tech](https://www.blacksintechnology.net/), and [Lesbians Who Tech](http://lesbianswhotech.org/), to name a few. Unfortunately, these groups often struggle to reach everyone who might benefit from association or membership. But even with significant membership, these groups often fail to effect change in  the technology industry which would lead to a better reflection of the wider community. We hear of companies that are interested in redressing the balance, but have been unsuccessful on their own. This suggests that there is potential for improvement if we can bridge this gap.
-
-  This unsession is to have a discussion on what groups can do to expand membership, help their members directly, and what can be done in outreach and collaborations with industry to effect positive change. We are interested in new ideas, as well as sharing experience on what has and has not worked in the past. Open to anyone who would like to support greater diversity of people in technology.
-
-* __Interest__: @quoll, @sehqlr
