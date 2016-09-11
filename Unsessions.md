@@ -1,19 +1,24 @@
 This wiki page is for suggestions for Strange Loop 2016 "Unsessions". We work hard at Strange Loop to put on a great program but sometimes there are topics that just don't make it to the schedule. During the conference we'll have several rooms reserved for sessions planned by YOU.
 
 * When: Friday Sept 16th, 7-10 pm (in 60 min slots)
-* Where: Union Station DoubleTree, rooms TBA
+* Where: Union Station DoubleTree
 * Equipment: A projector will be available in each of the provided rooms.
 
-## Proposal template
+## Schedule
 
-Copy this to the end and add your details:
+**PLEASE DO NOT CHANGE - email events@cognitect.com for updates**:
 
-<a name="anchor"/>
-### title
+| Time | New York Central | Illinois Central | Missouri Pacific | Frisco Burlington |
+|--:|:--:|:--:|:--:|:--:|
+|7:00 pm| [This is Your Brain on Programming](#your_brain) | [Weird GitHub](#Weird_GitHub) | [Docker/Container Patterns and Practices](#docker) | [Unit Testing JavaScript](#testing-js) |
+|8:00 pm| [Engineering Culture Hacking from Inside Out](#culture_hacking) | [Redux! Or: Unidirectional Data Flow for Humans](#redux) | [Unit, Integration, and E2E Testing with Cypress](#cypress) | [Getting started with Machine Learning](#ml) |
+|9:00 pm| [Converge: Apply Graphs to your Servers](#converge) | [Elm in Production: Panel Q&A](#elm-in-production) | [Game Developers Show and Tell](#gamedev) | [Declarative language on nested structures](#nested) |
 
-* __Hosted by:__ [name](link)
-* __Description:__ description
-* __Interest__: @<id>
+Not scheduled:
+
+* [Let's Get Physical!](#climbing) - (assume this will be scheduled separately)
+* [Cross platform declarative embedded(IoT) development on ARM & Intel](#pronghorn)
+* [Perl 6 / Rakudo Hacking](#perl6)
 
 ## Unsession proposals
 
@@ -83,7 +88,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
 * __Interest__: @VoltiSubito @gabejohnson
 
-<a name="Weird GitHub"/>
+<a name="Weird_GitHub"/>
 ### Weird GitHub: Alternate titles: GitHub in the Wild, GitHub you're doing what?
 
 * __Hosted by:__ Laura Webb [@LRW3bb](https://twitter.com/LRW3bb)
@@ -108,6 +113,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
 Sorry if I'm misunderstanding the format: when I heard about this, I thought it would consist of five-minute talks to get feedback from the audience. Some of these other proposals sound more extensive. The following is just something I want to learn about from a room full of experts.
 
+<a name="nested"/>
 ### Declarative language on nested structures
 
 * __Hosted by:__ Jim Pivarski
@@ -147,7 +153,7 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 This session will be more of a round table-type discussion than a presentation. I will come prepared with topics to discuss, not necessarily to present. You should come prepared to chat and give your take on unit testing JavaScript (or feel free to just listen as others do so) and we'll all walk away from the experience with things to think about hopefully.
 * __Interest__: @kentcdodds, @VoltiSubito, @jamieinfinity, @tinyels, you?
 
-<a name="anchor"/>
+<a name="docker"/>
 ### Docker/Container Patterns and Practices
 
 > What are successful ways to adopt containers? How are others solving X with containers? Should I do things *before* I consider containers? What about pitfalls, rough edges, winning, do's/don'ts, etc.
