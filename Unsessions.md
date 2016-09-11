@@ -6,7 +6,7 @@ This wiki page is for suggestions for Strange Loop 2016 "Unsessions". We work ha
 
 ## Schedule
 
-**PLEASE DO NOT CHANGE - email events@cognitect.com for updates**:
+**PLEASE DO NOT CHANGE - email info@thestrangeloop.com for updates**:
 
 | Time | New York Central | Illinois Central | Missouri Pacific | Frisco Burlington |
 |--:|:--:|:--:|:--:|:--:|
