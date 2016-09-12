@@ -8,11 +8,11 @@ This wiki page is for suggestions for Strange Loop 2016 "Unsessions". We work ha
 
 **PLEASE DO NOT CHANGE - email info@thestrangeloop.com for updates**:
 
-| Time | New York Central | Illinois Central | Missouri Pacific | Frisco Burlington |
-|--:|:--:|:--:|:--:|:--:|
-|7:00 pm| [This is Your Brain on Programming](#your_brain) | [Weird GitHub](#Weird_GitHub) | [Docker/Container Patterns and Practices](#docker) | [Unit Testing JavaScript](#testing-js) |
-|8:00 pm| [Engineering Culture Hacking from Inside Out](#culture_hacking) | [Redux! Or: Unidirectional Data Flow for Humans](#redux) | [Unit, Integration, and E2E Testing with Cypress](#cypress) | [Getting started with Machine Learning](#ml) |
-|9:00 pm| [Converge: Apply Graphs to your Servers](#converge) | [Elm in Production: Panel Q&A](#elm-in-production) | [Game Developers Show and Tell](#gamedev) | [Declarative language on nested structures](#nested) |
+| Time | New York Central | Illinois Central | Missouri Pacific | Frisco Burlington | Regency A&B |
+|--:|:--:|:--:|:--:|:--:|:--:|
+|7:00 pm| [This is Your Brain on Programming](#your_brain) | [Weird GitHub](#Weird_GitHub) | [Docker/Container Patterns and Practices](#docker) | [Unit Testing JavaScript](#testing-js) | Games / hacking / chat / bar |
+|8:00 pm| [Engineering Culture Hacking from Inside Out](#culture_hacking) | [Redux! Or: Unidirectional Data Flow for Humans](#redux) | [Unit, Integration, and E2E Testing with Cypress](#cypress) | [Getting started with Machine Learning](#ml) |  Games / hacking / chat / bar |
+|9:00 pm| [Converge: Apply Graphs to your Servers](#converge) | [Elm in Production: Panel Q&A](#elm-in-production) | [Game Developers Show and Tell](#gamedev) | [Declarative language on nested structures](#nested) |  Games / hacking / chat / bar |
 
 Not scheduled:
 
