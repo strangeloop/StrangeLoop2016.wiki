@@ -65,7 +65,7 @@ graphs in a next-generation configuration management tool called Converge. At th
 
 You should come to this talk if you are interested in modern infrastructure (like Containers and Schedulers) or want to learn about how we built a graph execution engine. This will be the first public unveiling of Converge. 
 
-* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani @ajitkoti @VoltiSubito @mtiller @capicue @tolmasky @quoll @conniez @carolinemarcks @BretFisher @markmandel @phunsberger @rebeccaskinner
+* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani @ajitkoti @VoltiSubito @mtiller @capicue @tolmasky @quoll @conniez @carolinemarcks @BretFisher @markmandel @phunsberger @rebeccaskinner @dvillega
 
 <a name="culture_hacking"/>
 ### Engineering Culture Hacking from Inside Out
@@ -78,7 +78,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
   You should come to this session if you are interested in the human factors involved in introducing new languages, tools and practices, particularly in large organisations prone to inertia.  Bring horror stories and success stories alike!
 
-* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl @martinkl @jamieinfinity @stellanor @jasondew @tinyels @j_fultz, @ivern @lgdean @carolinemarcks @antigrl @jcsims @sylphiae @hillaryj @avilladsen
+* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl @martinkl @jamieinfinity @stellanor @jasondew @tinyels @j_fultz, @ivern @lgdean @carolinemarcks @antigrl @jcsims @sylphiae @hillaryj @avilladsen @dvillega
 
 <a name="pronghorn"/>
 ### Cross platform declarative embedded(IoT) development on ARM & Intel
@@ -161,7 +161,7 @@ This session will be more of a round table-type discussion than a presentation. 
 * __Hosted by:__ Bret Fisher [The GHubs](https://github.com/BretFisher) [The Twitters](https://twitter.com/BretFisher)
 * __Description:__ This unsession is more of birds-of-a-feather style where I'll start the conversation and based on who shows up, it could lead to some Q&A with me or other Docker-in-Production attendees, or us all sharing Docker stories to the group. What you learned 6 months ago is likely no longer current in this fast-paced ecosystem. I'm also teaching the [pre-conf workshop](http://thestrangeloop.com/2016/deploying-and-scaling-applications-with-docker.html), and build/run container systems daily, so hope we all learn something.
 
-* __Interest__: @BretFisher, @markmandel, @VoltiSubito, @phunsberger, @swaroopch and?
+* __Interest__: @BretFisher, @markmandel, @VoltiSubito, @phunsberger, @swaroopch, @dvillega and?
 
 <a name="ml"/>
 ### Getting started with Machine Learning
