@@ -34,9 +34,13 @@ Voice your interest by adding yourself to the Interest list for different unsess
 
 * __Description:__ Do programmers make good rock climbers? How can we apply the techniques we think about in our code to the act of conquering a bouldering problem? Traditional strength is not a big advantage in climbing until it's used effectively. Performance is about using your energy wisely and visualizing what moves will help overcome the steps to reach the top. Validation comes in the form of testing the hypothetical moves for a pass or fail. Let's embrace the collaborative spirit in open source and apply it to rock climbing for a session of sharing [beta](https://en.wikipedia.org/wiki/Beta_(climbing)) at a nearby climbing gym.*
 
-*We would need to reach out to one of these two to see if they can accommodate the number of people interested. 
+We have two options
 * [Upper Limits](http://upperlimits.com/downtown/visit/)
 * [Climb So iLL](http://climbsoill.com/location-hours/)
+
+
+We can walk to either one (or Uber in groups to get to Climb So iLL). Meeting time around 7pm, location TBD. 
+Check out the [#climbing](https://strangeloop2016.slack.com/messages/climbing/) channel on Slack for day of details or tweet [@pmocampo](http://twitter.com/pmocampo) if you need to help finding the group.
 
 * __Interest:__ @mariusbutuc, @lfittl, @gbramwell, @ivern, @yonet
 
