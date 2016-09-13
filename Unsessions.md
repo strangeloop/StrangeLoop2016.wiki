@@ -67,7 +67,7 @@ graphs in a next-generation configuration management tool called Converge. At th
 
 You should come to this talk if you are interested in modern infrastructure (like Containers and Schedulers) or want to learn about how we built a graph execution engine. This will be the first public unveiling of Converge. 
 
-* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani @ajitkoti @VoltiSubito @mtiller @capicue @tolmasky @quoll @conniez @carolinemarcks @BretFisher @markmandel @phunsberger @rebeccaskinner @dvillega
+* __Interest__: @stevendborrelli @BrianHicks @dspiteself @sehqlr @rthadani @ajitkoti @VoltiSubito @mtiller @capicue @tolmasky @quoll @conniez @carolinemarcks @BretFisher @markmandel @phunsberger @rebeccaskinner @dvillega @yanowitz
 
 <a name="culture_hacking"/>
 ### Engineering Culture Hacking from Inside Out
