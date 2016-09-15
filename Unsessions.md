@@ -100,7 +100,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 * __Hosted by:__ Laura Webb [@LRW3bb](https://twitter.com/LRW3bb)
 * __Description:__ GitHub started as a way to work on code, but that's not the only use for it. As the platform continues to grow, the powerful tools of version control, forking, pull requests, changelogs, and platform communication are being used in an ever-increasing variety of projects. This Unsession will begin with showcasing examples of interesting use-cases and have a section at the end for 3-minute lightning-talks by those that are using GitHub in unusual ways. Keywords and terms: Museum data, thesis-writing, humor, bots, HR uses of GitHub, data visualization, remixing music, collaborative writing, recipes 
 
-* __Interest__: @mariusbutuc, @cdzombak, @jamieinfinity, @j_fultz, @smourapina, @mel_tar, @BretFisher
+* __Interest__: @mariusbutuc, @cdzombak, @jamieinfinity, @j_fultz, @smourapina, @mel_tar, @BretFisher, @andrewjl
 
 <a name="elm-in-production"/>
 ### Elm in Production: Panel Q&A
@@ -124,7 +124,7 @@ Sorry if I'm misunderstanding the format: when I heard about this, I thought it 
 
 * __Hosted by:__ Jim Pivarski
 * __Description:__ I'm designing a system for analyzing high energy physics data and would like to use a well-known declarative language as a user interface. I considered SQL, but it is far too cumbersome to handle typical queries on nested data structures. I feel like I'm forced to invent a new language to express the kinds of queries I have in mind, but I'd like to ask a room full of StrangeLoop attendees if there might be a better option I'm not aware of. I can present five-minute slides of the kinds of calculations that are common in high energy physics. Note also my [StackOverflow question](http://stackoverflow.com/questions/38831961/what-declarative-language-is-good-at-analysis-of-tree-like-data) on the same topic.
-* __Interest__: @martinkl @cemerick @quoll @sehqlr @cdzombak
+* __Interest__: @martinkl @cemerick @quoll @sehqlr @cdzombak @andrewjl
 
 <a name="perl6"/>
 ### Perl 6 / Rakudo Hacking
@@ -182,4 +182,4 @@ This session will be more of a round table-type discussion than a presentation. 
     * Simplest way to get data?
     * What's the best way to learn? "Follow" Kaggle? Meetups? Online communities?
 
-* __Interest__: @swaroopch, @adonoho, @jamieinfinity, @sylphiae, @sehqlr, @cdzombak, @yanowitz
+* __Interest__: @swaroopch, @adonoho, @jamieinfinity, @sylphiae, @sehqlr, @cdzombak, @yanowitz, @andrewjl
