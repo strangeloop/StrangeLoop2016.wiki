@@ -18,7 +18,7 @@ This wiki page is for suggestions for Strange Loop 2016 "Unsessions". We work ha
 
 Not scheduled:
 
-* [Let's Get Physical!](#climbing) - (assume this will be scheduled separately)
+* [Let's Get Physical!](#climbing) - scheduled separately. Meeting place TBD on the [#climbing](https://strangeloop2016.slack.com/messages/climbing/) Slack channel.
 * [Cross platform declarative embedded(IoT) development on ARM & Intel](#pronghorn)
 * [Perl 6 / Rakudo Hacking](#perl6)
 
