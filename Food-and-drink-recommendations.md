@@ -92,6 +92,8 @@ These places are close and look like they have some reasonable vegan options:
 
 * Porano’s 634 Washington Ave, St. Louis, MO 63101
 
+* Medina Grill 1327 Washington Ave St Louis MO 63103 (tasty shawarma)
+
 
 ## Wanna explore? Around town hot spots
 
