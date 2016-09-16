@@ -59,7 +59,7 @@ Check out the [#climbing](https://strangeloop2016.slack.com/messages/climbing/) 
 
 * __Hosted by:__ JC Montemayor Elosua ([@jmont](https://github.com/jmont))
 * __Description:__ Learn about Redux! We will walk through how this architecture works within an app and then if time permits we'll see real examples from my daily work as a web engineer at The New York Times. You should come to this talk if you have no idea what Unidirectional Data Flow is or would like to learn about Redux from a different perspective. Alternative titles for this talk via my coworkers: "Redux: Wut." and "Redux: Y?"
-* __Interest__: @aufrank, @cdzombak, @delambo, @lfittl, @martinkl, @mtiller, @carolinemarcks, @antigrl, @tinyels
+* __Interest__: @aufrank, @cdzombak, @delambo, @lfittl, @martinkl, @mtiller, @carolinemarcks, @antigrl, @tinyels, @mrosenberg
 
 
 <a name="converge"/>
@@ -84,7 +84,7 @@ You should come to this talk if you are interested in modern infrastructure (lik
 
   You should come to this session if you are interested in the human factors involved in introducing new languages, tools and practices, particularly in large organisations prone to inertia.  Bring horror stories and success stories alike!
 
-* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl @martinkl @jamieinfinity @stellanor @jasondew @tinyels @j_fultz, @ivern @lgdean @carolinemarcks @antigrl @jcsims @sylphiae @hillaryj @avilladsen @dvillega
+* __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl @martinkl @jamieinfinity @stellanor @jasondew @tinyels @j_fultz, @ivern @lgdean @carolinemarcks @antigrl @jcsims @sylphiae @hillaryj @avilladsen @dvillega, @mrosenberg
 
 <a name="pronghorn"/>
 ### Cross platform declarative embedded(IoT) development on ARM & Intel
@@ -182,4 +182,4 @@ This session will be more of a round table-type discussion than a presentation. 
     * Simplest way to get data?
     * What's the best way to learn? "Follow" Kaggle? Meetups? Online communities?
 
-* __Interest__: @swaroopch, @adonoho, @jamieinfinity, @sylphiae, @sehqlr, @cdzombak, @yanowitz, @andrewjl, @jpotisch, @jsonheath
+* __Interest__: @swaroopch, @adonoho, @jamieinfinity, @sylphiae, @sehqlr, @cdzombak, @yanowitz, @andrewjl, @jpotisch, @jsonheath, @mrosenberg
