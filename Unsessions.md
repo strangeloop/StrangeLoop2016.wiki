@@ -78,11 +78,37 @@ You should come to this talk if you are interested in modern infrastructure (lik
 #### Or, How I Learned to Stop Worrying and Start a Committee
 
 * __Hosted by:__ Sam Stokes ([@samstokes](http://blog.samstokes.co.uk))
+* [Slides](https://dl.dropboxusercontent.com/u/4137906/Talk%20slides/culture-hacking-2016-09-17.zip) (extract zip and open index.html)
 * __Description:__ Wish you could use Elm at work?  Are you still selling your manager on functional programming?  Did you finally get your teammates writing unit tests, only to see them forgotten as the next deadline approached?  Do you feel like you're surrounded by a culture that just doesn't care about the same things you do?  And how can you change any of that, without giving up coding and switching to management?
 
   I'll talk about my experience of culture change in teams of 10, 100 and 1000 engineers, and how I accidentally started a committee and it wasn't terrible.  After my (short) talk we'll have an open discussion about strategies to channel the frustration and actually make a lasting change to the culture of your workplace.
 
   You should come to this session if you are interested in the human factors involved in introducing new languages, tools and practices, particularly in large organisations prone to inertia.  Bring horror stories and success stories alike!
+
+#### Book recommendations:
+
+Field Guide to Understanding Human Error - Sidney Dekker
+  - https://smile.amazon.com/dp/1472439058
+  - Nobody comes to work to do a bad job
+  - "Cause and effect" can be misleading in complex systems
+
+Thinking in Systems: A Primer - Donella Meadows
+  - https://smile.amazon.com/dp/B005VSRFEA
+  - Feedback loops
+  - Unintended consequences of incentives
+  - Bounded rationality
+
+Becoming a Technical Leader - Gerald Weinberg
+  - https://smile.amazon.com/dp/B004J4VV3I
+  - Leadership as something you do, not a title you are given
+
+Driving Technical Change - Terrence Ryan
+  - https://pragprog.com/book/trevan/driving-technical-change
+  - Recommended by John Tuley
+
+The Phoenix Project - Gene Kim, Kevin Behr, George Spafford
+  - https://smile.amazon.com/dp/0988262592
+  - "Business novel" (basically an extended worked example) - fictionalised account of a dysfunctional company, and how the main character learns to fix things
 
 * __Interest__: @ckoster22 @jgorinsky @jmtuley @VoltiSubito @cdzombak @lfittl @martinkl @jamieinfinity @stellanor @jasondew @tinyels @j_fultz, @ivern @lgdean @carolinemarcks @antigrl @jcsims @sylphiae @hillaryj @avilladsen @dvillega, @mrosenberg
 
