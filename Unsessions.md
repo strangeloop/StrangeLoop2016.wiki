@@ -52,7 +52,7 @@ Check out the [#climbing](https://strangeloop2016.slack.com/messages/climbing/) 
 * __Hosted by:__ Wil Wade ([@wilwade](https://github.com/wilwade))
 * __Description:__ How well do you understand the primary tool in programming: your brain? Join an introductory exploration of flow state, mental models, and burnout.
 * __Interest__: @sehqlr, @mariusbutuc, @ajitkoti, @rthadani, @VoltiSubito, @cdzombak, @lfittl, @jamieinfinity, @stellanor, @j_fultz, @yonet, @conniez, @BretFisher @markmandel @hillaryj @avilladsen, @mrosenberg
-
+* __Slides__: [Google Slides](https://docs.google.com/presentation/d/1oeL4TTep13y8YUd2ScxB_Zzr7RgzVUTgNkMacsnRYWo/edit?usp=sharing)
 
 <a name="redux"/>
 ### Redux! Or: Unidirectional Data Flow for Humans
