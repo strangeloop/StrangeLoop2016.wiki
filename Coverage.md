@@ -4,6 +4,12 @@ Official:
 * Pictures (coming soon)
 * Transcripts (coming soon)
 
+Pictures:
+
+*  [Jesse Williamson](https://www.flickr.com/photos/139190403@N04/sets/72157670662021623)
+
 Blogs:
 
 * [Talks & Conversation Snippets from Strangeloop 2016](https://medium.com/@brindelle/talks-conversation-snippets-from-strangeloop-2016-faf200cc1c8) - Bonnie Eisenman
+
+
