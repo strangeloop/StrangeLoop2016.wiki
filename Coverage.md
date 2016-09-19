@@ -11,5 +11,6 @@ Pictures:
 Blogs:
 
 * [Talks & Conversation Snippets from Strangeloop 2016](https://medium.com/@brindelle/talks-conversation-snippets-from-strangeloop-2016-faf200cc1c8) - Bonnie Eisenman
+* [Strangeloop 2016 Recommendations](https://xivilization.net/~marek/blog/2016/09/19/strangeloop-2016-recommendations/) - Marek Kubica
 
 
