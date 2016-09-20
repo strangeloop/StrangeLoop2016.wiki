@@ -9,9 +9,10 @@ Pictures:
 
 *  [Jesse Williamson](https://www.flickr.com/photos/139190403@N04/sets/72157670662021623)
 
-Blogs and articles:
+Blogs, articles, notes:
 
 * [Talks & Conversation Snippets from Strangeloop 2016](https://medium.com/@brindelle/talks-conversation-snippets-from-strangeloop-2016-faf200cc1c8) - Bonnie Eisenman
 * [Strangeloop 2016 Recommendations](https://xivilization.net/~marek/blog/2016/09/19/strangeloop-2016-recommendations/) - Marek Kubica
 * [Strange Loop 2016 Recap: Safeguards Against Government Hacking, Plus Clojure and Java 9](https://www.infoq.com/news/2016/09/strange-loop-2016) - InfoQ
 * [elm-conf-2016-notes](https://github.com/oldfartdeveloper/elm-conf-2016-notes/blob/master/README.md) - Scott Smith
+* [Talk notes](https://www.dropbox.com/sh/te0s1mysmo248ir/AAA-Fv4DAsd1oDbNW9GKexrUa?dl=0) - Jessica Kerr
