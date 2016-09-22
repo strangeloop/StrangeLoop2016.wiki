@@ -18,3 +18,4 @@ Blogs, articles, notes:
 * [elm-conf-2016-notes](https://github.com/oldfartdeveloper/elm-conf-2016-notes/blob/master/README.md) - Scott Smith
 * [Talk notes](https://www.dropbox.com/sh/te0s1mysmo248ir/AAA-Fv4DAsd1oDbNW9GKexrUa?dl=0) - Jessica Kerr
 * [Strange Loop and Elm Conf 2016 Review](http://jaketrent.com/post/strange-loop-elm-conf-2016-review/) - Jake Trent
+* [The Strangely Amazing Experience Of Strange Loop 2016](https://medium.com/@daneezo/the-strangely-amazing-experience-of-strange-loop-2016-a7d3a691a4cb) - Daneez Owais
