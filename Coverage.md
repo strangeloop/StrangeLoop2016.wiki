@@ -2,7 +2,7 @@ Official:
 
 * [Strange Loop Videos](https://www.youtube.com/playlist?list=PLcGKfGEEONaDvuLDFFKRfzbsaBuVVXdYa)
 * [elm-conf Videos](https://www.youtube.com/playlist?list=PLglJM3BYAMPH2zuz1nbKHQyeawE4SN0Cd)
-* Pictures (coming soon)
+* [Pictures](https://www.flickr.com/photos/strangeloop2016/albums)
 * Transcripts (coming soon)
 
 Pictures:
