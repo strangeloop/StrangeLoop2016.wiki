@@ -22,3 +22,4 @@ Blogs, articles, notes:
 * [RustConf and Strange Loop 2016](http://hellomalisa.me/2016-09-20/rustconf-and-strange-loop.html) - Malisa Smith
 * [StrangeLoop 2016: A Summary](http://daydreamsinruby.com/strangeloop-2016-summary/) - Allison McMillan
 * [Strange Loop 2016 Recap](http://tech.parkassist.com/blog/2016/10/31/strange-loop-2016-recap) - Avi Flax
+* [B'More Stunners: Over and Out!](http://railsgirlssummerofcode.org/blog/2016-10-30-B-More-Stunners-Over-and-Out) - Oreoluwa Akinsanmi and Ashley Jean
